@@ -1,0 +1,25 @@
+text,label
+"BCP tu cuenta fue bloqueada ingresa a <URL_DOMAIN:bcp-validacion.xyz> para verificar tus datos",phishing
+"Banco informa movimiento sospechoso valida tu identidad en <URL_DOMAIN:seguridad-banco.xyz>",phishing
+"Tu tarjeta fue suspendida actualiza tus datos en <URL_DOMAIN:tarjeta-validar.com>",phishing
+"Ganaste un premio reclama ahora en <URL_DOMAIN:premio-gratis.xyz>",phishing
+"Urgente tu clave sera bloqueada ingresa al link para evitar suspension",phishing
+"Interbank alerta valida tu cuenta con codigo <CODE> en <URL_DOMAIN:interbank-login.xyz>",phishing
+"BBVA seguridad actualiza tus datos para no perder acceso a tu cuenta",phishing
+"Tu paquete esta retenido paga envio en <URL_DOMAIN:paquete-envio.xyz>",phishing
+"Se detecto acceso no reconocido ingresa a <URL_DOMAIN:login-verificacion.xyz>",phishing
+"Felicidades recibiste bono especial completa tus datos en este enlace",phishing
+"Estimado usuario su cuenta necesita verificacion urgente",phishing
+"No compartas este codigo pero ingresa a este enlace para recuperar tu cuenta",phishing
+"Codigo de verificacion <CODE> no compartas este codigo con nadie",safe
+"Tu saldo actual es de 25 soles gracias por usar nuestro servicio",safe
+"Recordatorio de cita medica manana a las 10 am",safe
+"Hola nos reunimos hoy a las 5 en la universidad",safe
+"Tu pedido fue entregado correctamente gracias por comprar",safe
+"Tu codigo de acceso es <CODE> usalo solo en la app oficial",safe
+"Confirmamos tu reserva para manana a las 8 pm",safe
+"Tu recibo de luz esta disponible en la plataforma oficial",safe
+"Gracias por tu pago el comprobante fue registrado",safe
+"Tu clase virtual inicia en 15 minutos revisa el aula",safe
+"Maria te envio un mensaje en el grupo de estudio",safe
+"El banco informa que tu operacion fue realizada correctamente",safe
